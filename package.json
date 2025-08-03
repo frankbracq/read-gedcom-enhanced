@@ -1,0 +1,54 @@
+{
+  "name": "read-gedcom-enhanced",
+  "version": "1.0.0",
+  "description": "Enhanced GEDCOM parser based on read-gedcom with automatic encoding fixes, performance optimizations, and streaming support for large genealogy files",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "test:encoding": "node tests/encoding.test.js",
+    "test:performance": "node tests/performance.test.js",
+    "test:compatibility": "node tests/compatibility.test.js",
+    "benchmark": "node benchmarks/compare-parsers.js",
+    "demo": "node examples/basic-usage.js"
+  },
+  "keywords": [
+    "gedcom",
+    "genealogy",
+    "parser",
+    "family-tree",
+    "encoding",
+    "ansi",
+    "utf8",
+    "streaming",
+    "performance"
+  ],
+  "author": {
+    "name": "Frank Bracq",
+    "email": "your-email@example.com"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/frankbracq/read-gedcom-enhanced.git"
+  },
+  "bugs": {
+    "url": "https://github.com/frankbracq/read-gedcom-enhanced/issues"
+  },
+  "homepage": "https://github.com/frankbracq/read-gedcom-enhanced#readme",
+  "dependencies": {
+    "read-gedcom": "^0.3.2"
+  },
+  "devDependencies": {
+    "parse-gedcom": "^1.0.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ]
+}
